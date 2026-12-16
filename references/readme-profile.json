@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 461｜Cutaway Compartments: keeps the photograph above and redraws below as an editorial line-drawn cutaway on a warm off-white ground. Subject, objects and actions become interlocking compartments of staggered heights, each a tiny everyday moment of small figures. Loose single-weight black ink, hard-edged flat colour and stipple; only a few rooms filled, the rest open line, a jagged silhouette with objects spilling past the edge, on a central axis. Hues follow the photo: high-key, bright, mid-to-high chroma, warm and cool blocks. A same-width shop-sign title sits below, naming an object or place in joined geometric strokes, any language, Chinese in simplified characters when used, no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-461 or asks for a staggered line-drawn cutaway from a photo.",
+  "short_description": "剖面格群：上半留着照片，下半剖成错落线描隔间，底下托着店招题签",
+  "zh-CN": {
+    "name": "剖面格群",
+    "tagline": "上半留着照片，下半剖成错落隔间，小人日常托着店招题签。",
+    "look": "上半留着原照片，真实的摄影风貌都在，这里不加字。下半换成暖白底上的当代编辑线描剖面：照片里的主体、物件和动作被剖成高低错落、彼此咬合的隔间，每格是小人的日常片刻；线是自由的黑墨单线，配硬边平涂和点描阴影，少数隔间整格铺色，其余线框透出底色，格群拼成参差剪影，零星小物骑在边上往外溢，色相跟着照片走，底调高调、明快、中高纯度，冷暖色块作点缀，感觉明朗而温暖。格群沿中轴摆正，正下方同宽的题签托住它，标题取照片里的具体物件或地点，几何笔画首尾相连，像店招字标，不写感悟；文字不限语种，用到中文时用简体。下半里图文和留白大致相当，周围页边距清楚匀齐，图文不碰画边，空白处不加装饰。",
+    "traits": [
+      "高低错落的咬合隔间",
+      "黑墨单线与点描阴影",
+      "少数铺色其余透底",
+      "参差剪影与骑边小物",
+      "同宽的店招题签"
+    ],
+    "good": [
+      "能拆成日常片段的场景：咖啡杯、一只狗、一间客厅、带花的楼",
+      "物件清楚、能起具体名字的照片：马克杯、面包、小船、阳台",
+      "动作可以分成几小段的人和动物：揉面、浇花、趴在窗边"
+    ],
+    "poor": [
+      "只有脸部、没有物件或地点可做标题的特写",
+      "想要每格铺满、整齐等大的格子，或画成写实剖面的需求",
+      "想写感悟、用繁体，或在空白处加边饰的需求"
+    ]
+  },
+  "en": {
+    "name": "Cutaway Compartments",
+    "tagline": "Keeps the photo above and cuts the rest into staggered ink rooms of tiny daily life, on a shop-sign title.",
+    "look": "The upper half keeps the photograph, with its real photographic look and no new lettering. The lower half becomes a contemporary editorial line-drawn cutaway on a warm off-white ground: the subject, objects and actions are sliced into interlocking compartments of staggered heights, every compartment a miniature everyday moment of small figures, drawn with loose single-weight black ink, hard-edged flat colour and stippled shading; a few compartments are filled edge to edge and the rest stay open line so the ground shows through, and the cluster forms a jagged silhouette with small objects perched on the edge and spilling outward. Hues follow the photo in a high-key, bright, mid-to-high chroma base, with warm and cool blocks as accents, clear and warm. The cluster sits on a central axis, with a title label of the same width directly below as its base, naming a specific object or place in geometric strokes joined end to end like a shop sign and carrying no musings, in any language, Chinese in simplified characters when used; image and empty space in the lower half are roughly equal, the margins are clear and even, nothing touches the edge, and the blanks stay undecorated.",
+    "traits": [
+      "Staggered interlocking compartments",
+      "Single-weight ink and stipple",
+      "A few filled rooms, the rest open",
+      "Jagged silhouette with objects spilling",
+      "Shop-sign title of the same width"
+    ],
+    "good": [
+      "A scene that can split into everyday moments: a cup of coffee, a dog, a living room, a flowered building",
+      "A photo with a clear object that can be named: mugs, bread, a boat, a balcony",
+      "A person or animal whose action breaks into small beats: kneading dough, watering plants, lying by a window"
+    ],
+    "poor": [
+      "A face-only close-up with no object or place to name in the title",
+      "Requests to fill every room, use equal compartments, or draw a realistic cutaway",
+      "Requests for a musing, traditional Chinese characters, or decoration in the blanks"
+    ]
+  },
+  "ja": {
+    "name": "断面の小部屋",
+    "tagline": "写真を上に残し、下を高低の小部屋に切って、店先の題字を台座にします。",
+    "look": "上半分は元の写真のまま、本当の写真の見え方を残し、新しい文字は足しません。下半分は暖かなオフホワイトの地の上の、現代の編集線描による断面図で、主体と物と動作を、高さがまちまちで互いにはまり合う小部屋に割り、部屋ごとに小人の日常を描き、線はゆったりした同じ太さの黒インク、塗りは硬いはりのある平塗り、陰は点描で、部屋のいくつかだけを端まで塗り、残りは線を透かして地を見せ、全体はぎざぎざの影絵になり、小さな物が縁に乗ってはみ出し、色相は写真に合わせ、ハイキーで明るく、彩度は中から高め、暖色と寒色の面を差し色にして、明るく暖かい気持ちにします。群れは中心の軸で釣り合い、すぐ下に同じ幅の題字が台座として乗り、題は写真のなかの具体的な物か場所で、幾何学的な画が端と端でつながり、店先の看板の字のようになり、感想は書かず、言語は自由で、中国語なら簡体字です。下半分では絵と余白がおおよそ同じ分量で、周囲の余白は揃ってはっきりし、絵も字も縁に触れず、空白に飾りはありません。",
+    "traits": [
+      "高低にはまり合う小部屋",
+      "同じ太さの黒線と点描",
+      "一部だけ塗り残りは透かし",
+      "ぎざぎざの影絵とはみ出す小物",
+      "同じ幅の看板題字"
+    ],
+    "good": [
+      "日常の断片に分けられる場面：コーヒー、犬、居間、花のある建物",
+      "具体的な名前が付けられる物：マグカップ、パン、舟、バルコニー",
+      "動作を小刻みに分けられる人や動物：生地をこねる、水をやる、窓辺に寝そべる"
+    ],
+    "poor": [
+      "題にできる物も場所もない、顔だけの接写",
+      "全部の部屋を塗りたい、同じ高さの格子にしたい、写実の断面にしたい場合",
+      "感想を書きたい、繁体字を使いたい、空白に飾りを足したい場合"
+    ]
+  },
+  "ko": {
+    "name": "단면 칸막이",
+    "tagline": "위는 사진을 두고, 아래는 들쭉날쭉한 칸으로 잘라 작은 일상을 담고, 간판형 제목을 받칩니다.",
+    "look": "위쪽은 원래 사진 그대로이고, 새 글자는 넣지 않습니다. 아래쪽은 따뜻한 오프화이트 바탕 위의 오늘날 편집 선화 단면으로, 사진 속 주체와 물건과 동작을 높이가 들쭉날쭉하고 서로 맞물리는 칸으로 나누고, 칸마다 작은 사람의 일상을 담으며, 선은 풀어진 같은 굵기의 검은 먹선이고 딱딱한 가장자리의 평칠과 점묘 그림자가 붙고, 몇 칸만 끝까지 칠하고 나머지는 선만 남겨 바탕이 비치게 해서 칸 무리가 들쑥날쑥한 실루엣이 되고 자잘한 물건이 가장자리에 걸터 밖으로 넘치며, 색은 사진을 따르되 하이키하고 밝으며 채도는 중간에서 높게 잠그고, 따뜻한 색과 찬 색 면을 포인트로 써서 맑고 따뜻하게 느껴지게 합니다. 무리는 중심축에 맞춰 균형 잡고, 바로 아래에 같은 너비의 제목 팻말이 받침이 되며, 제목은 사진 속 구체적인 물건이나 장소에서 따오고 기하학적 획이 끝과 끝을 이어 가게 간판처럼 쓰이며 감상을 적지 않으며, 글의 언어는 가리지 않고, 중국어를 쓸 때는 간체입니다. 아래쪽에서 그림과 여백은 거의 같고, 가장자리 여백은 고르고 분명하며, 그림과 글은 끝에 닿지 않고, 빈곳에 장식은 없습니다.",
+    "traits": [
+      "들쭉날쭉 맞물리는 칸",
+      "같은 굵기의 먹선과 점묘",
+      "몇 칸만 칠하고 나머지는 비침",
+      "들쑥날쑥한 실루엣과 걸친 소품",
+      "같은 너비의 간판 제목"
+    ],
+    "good": [
+      "일상 조각으로 나눌 수 있는 장면: 커피, 개, 거실, 꽃이 있는 건물",
+      "구체적인 이름이 붙는 물건이 분명한 사진: 머그컵, 빵, 배, 발코니",
+      "동작이 잘게 나뉘는 사람이나 동물: 반죽하기, 물 주기, 창가에 엎드리기"
+    ],
+    "poor": [
+      "제목으로 삼을 물건이나 장소가 없는 얼굴 클로즈업",
+      "칸마다 다 칠하거나, 높이를 맞춘 격자로 하거나, 사실적인 단면으로 그리고 싶은 경우",
+      "감상을 쓰거나, 번체자를 쓰거나, 빈곳에 장식을 더하고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "حجرات المقطع",
+    "tagline": "يبقي الصورة في الأعلى ويقطع الأسفل إلى حجرات متداخلة ليوميات صغيرة، فوق عنوان كلوحة محل.",
+    "look": "يبقى النصف العلوي الصورة كما هي، بمظهرها الفوتوغرافي الحقيقي، ومن دون كلمات جديدة. يصير النصف السفلي رسماً تحريرياً معاصراً بالخط على أرضية بيضاء دافئة، يُقطَّع فيه الموضوع والأشياء والحركة إلى حجرات متداخلة متفاوتة الارتفاع، وفي كل حجرة لحظة يومية صغيرة لأشخاص صغار، بخط حبر أسود حر من ثخن واحد وتلوين مسطح ذي حواف حادة وتظليل منقط، فتُملأ حجرات قليلة حتى أطرافها وتبقى البقية خطاً مفتوحاً تظهر منه الأرضية، وتتكون من المجموعة صورة ظلية مسننة تقف على حافتها أشياء صغيرة وتفيض إلى الخارج، وتتبع الألوان الصورة في أساس عالي الإضاءة، مشرق، متوسط إلى عالٍ في التشبع، مع مساحات دافئة وباردة للتوكيد، بإحساس واضح ودافئ. تتوازن المجموعة على محور وسطي، وتحتها مباشرة لافتة عنوان بعرضها نفسه تقوم مقام القاعدة، ويُؤخذ العنوان من شيء أو مكان محدد في الصورة بضربات هندسية تتصل طرفاً بطرف كحروف لافتة محل، ومن دون خواطر؛ واللغة حرة، والصينية حين تُستخدم تكون مبسطة. في النصف السفلي يتقارب الرسم والفراغ، والهوامش واضحة مستوية، ولا يلامس الرسم ولا الكتابة الحافة، ولا يُضاف زخرف إلى الفراغ.",
+    "traits": [
+      "حجرات متداخلة متفاوتة الارتفاع",
+      "حبر أسود بثخن واحد وتظليل منقط",
+      "حجرات قليلة ممتلئة والبقية مفتوحة",
+      "صورة ظلية مسننة وأشياء تفيض",
+      "عنوان بعرض المجموعة كلوحة محل"
+    ],
+    "good": [
+      "مشهد يُقسم إلى لحظات يومية: فنجان قهوة، كلب، غرفة جلوس، مبنى مزهر",
+      "صورة فيها شيء واضح يمكن تسميته: أكواب، خبز، قارب، شرفة",
+      "شخص أو حيوان ينقسم فعله إلى لقطات صغيرة: عجن العجين، سقي النبات، الاستلقاء عند النافذة"
+    ],
+    "poor": [
+      "لقطة وجه فقط من دون شيء أو مكان يصلح عنواناً",
+      "طلب ملء كل حجرة، أو حجرات متساوية الارتفاع، أو مقطع واقعي",
+      "طلب خاطر تأملي، أو صينية تقليدية، أو زخرفة في الفراغ"
+    ]
+  }
+}

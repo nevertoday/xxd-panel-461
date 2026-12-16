@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 461"
+  short_description: "剖面格群：上半留着照片，下半剖成错落线描隔间，底下托着店招题签"
+  default_prompt: "Use $xxd-panel-461 to turn my photo into Cutaway Compartments artwork."
